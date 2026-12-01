@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111827" />
+  <meta name="description" content="NovaMart Superstore — everyday groceries, household essentials and personal care, serving Ho &amp; Accra, Ghana. Same-day delivery or free store pickup." />
+  <title>NovaMart Superstore — Everyday Retail in Ho &amp; Accra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <svg class="svg-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.4-3.4"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+      <symbol id="i-heart-fill" viewBox="0 0 24 24" fill="currentColor"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 18h2M10 18h10"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="18" r="2"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.9a2 2 0 0 0 2-1.6L21 8H6"/><circle cx="10" cy="20" r="1.2" fill="currentColor" stroke="none"/><circle cx="18" cy="20" r="1.2" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h11v11H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="19" r="1.7"/><circle cx="17.5" cy="19" r="1.7"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v10h16V10M3 10l1.7-6h14.6L21 10a2.6 2.6 0 0 1-4.5 1.7A2.7 2.7 0 0 1 12 13a2.7 2.7 0 0 1-4.5-1.3A2.6 2.6 0 0 1 3 10Z"/><path d="M9 20v-5h6v5"/></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.6 3 8.2 7 10 4-1.8 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.8-.79.97-.14.16-.29.18-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.47c-.16 0-.43.06-.65.31-.22.25-.85.83-.85 2.02 0 1.19.87 2.34 1 2.5.12.16 1.71 2.61 4.14 3.66.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.18-.47-.3Z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v5M12 17.5v.1"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.6 3h3l1.5 4-2 1.5a13 13 0 0 0 6.4 6.4l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A18 18 0 0 1 4.6 5.2 2 2 0 0 1 6.6 3Z"/></symbol>
+      <symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6-7-7 7 7 7"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8 12 3l9 5v9l-9 5-9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v9"/></symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="10" width="15" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+      <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M2.5 10h19M6 15h4"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.7-4.4L3 9M3 4v5h5M4 13a8 8 0 0 0 14.7 4.4L21 15m0 5v-5h-5"/></symbol>
+      <symbol id="i-location" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.6 7-12a7 7 0 1 0-14 0c0 6.4 7 12 7 12Z"/><circle cx="12" cy="9" r="2.6"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#catalog">Skip to products</a>
+
+  <div class="store-view" id="storeView">
+    <div class="utility-strip">
+      <div class="container utility-inner">
+        <span class="utility-item"><svg class="ico" aria-hidden="true"><use href="#i-location"/></svg>Ho &amp; Accra, Ghana</span>
+        <span class="utility-sep" aria-hidden="true">•</span>
+        <span class="utility-item utility-hours">Mon–Sat: 8:00 AM – 8:00 PM</span>
+        <span class="utility-sep" aria-hidden="true">•</span>
+        <span class="utility-item utility-hours">Sun: 2:00 PM – 8:00 PM</span>
+        <span class="utility-sep" aria-hidden="true">•</span>
+        <span class="utility-item utility-pickup"><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>Free Pickup at Store</span>
+      </div>
+    </div>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="#top" id="brandHome" aria-label="NovaMart Superstore home">
+          <span class="brand-word">NOVAMART</span>
+          <span class="brand-sub">SUPERSTORE</span>
+        </a>
+
+        <div class="search-wrap" id="searchWrap">
+          <div class="search-box">
+            <svg class="ico search-ico" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="searchInput" type="search" placeholder="Search rice, oil, Milo, diapers…" aria-label="Search products" autocomplete="off" spellcheck="false" aria-controls="searchDropdown" aria-expanded="false" aria-autocomplete="list" />
+            <button class="search-clear" id="searchClear" type="button" aria-label="Clear search" hidden><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </div>
+          <div class="search-dropdown" id="searchDropdown" role="listbox" aria-label="Search suggestions" hidden></div>
+        </div>
+
+        <div class="header-actions">
+          <button class="header-btn" id="savedBtn" type="button" aria-label="Saved items">
+            <svg class="ico" aria-hidden="true"><use href="#i-heart"/></svg>
+            <span class="header-btn-label">Saved</span>
+            <span class="header-count" id="savedCount">0</span>
+          </button>
+          <button class="header-btn" id="accountBtn" type="button" aria-label="Account and orders">
+            <svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>
+            <span class="header-btn-label">Account / Orders</span>
+          </button>
+          <button class="admin-pill" id="adminToggle" type="button" aria-label="Open store admin">
+            <span class="admin-dot" aria-hidden="true"></span>
+            <span class="admin-pill-label">Store Admin</span>
+            <svg class="ico admin-arrow" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+          </button>
+          <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+            <svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg>
+            <span class="cart-btn-text">Cart <span class="cart-count" id="cartCount">0</span></span>
+            <span class="cart-btn-sep" aria-hidden="true">•</span>
+            <span class="cart-total" id="cartTotal">GHS 0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="campaign container" aria-labelledby="campaignTitle">
+        <div class="campaign-banner">
+          <div class="campaign-copy">
+            <span class="campaign-kicker">Ho same-day retail</span>
+            <h1 id="campaignTitle">Everyday household &amp; grocery deals in Ho — <span>same-day delivery or express pickup.</span></h1>
+            <p class="campaign-note">Shelf prices, real stock counts and a basket that stays with you. Order before 6:00 PM for delivery across Ho today.</p>
+            <div class="campaign-meta">
+              <span><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Ho delivery · GHS 15</span>
+              <span><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>Pickup free</span>
+              <span><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Paystack test checkout</span>
+            </div>
+          </div>
+          <div class="campaign-media" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="" loading="eager" />
+            <span class="campaign-media-tag"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Open today until 8 PM</span>
+          </div>
+        </div>
+
+        <div class="category-chips" id="categoryChips" role="tablist" aria-label="Filter by aisle">
+          <button class="chip is-active" type="button" data-category="all" role="tab" aria-selected="true">All Aisles</button>
+          <button class="chip" type="button" data-category="groceries" role="tab" aria-selected="false">Groceries &amp; Grains</button>
+          <button class="chip" type="button" data-category="oils" role="tab" aria-selected="false">Cooking Oils &amp; Canned</button>
+          <button class="chip" type="button" data-category="beverages" role="tab" aria-selected="false">Beverages</button>
+          <button class="chip" type="button" data-category="household" role="tab" aria-selected="false">Household &amp; Laundry</button>
+          <button class="chip" type="button" data-category="personal" role="tab" aria-selected="false">Baby &amp; Personal Care</button>
+          <button class="chip chip-deal" type="button" data-category="deals" role="tab" aria-selected="false"><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>50 GHS &amp; Under</button>
+        </div>
+      </section>
+
+      <section class="recommend container" aria-labelledby="recTitle">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow" id="recEyebrow">Ho basket picks</span>
+            <h2 id="recTitle">Popular in Ho Today</h2>
+            <p id="recSub">The essentials moving fastest at our Ho store.</p>
+          </div>
+          <div class="shelf-controls">
+            <button class="shelf-btn" type="button" id="shelfPrev" aria-label="Scroll recommendations left"><svg class="ico" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+            <button class="shelf-btn" type="button" id="shelfNext" aria-label="Scroll recommendations right"><svg class="ico" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          </div>
+        </div>
+        <div class="rec-shelf" id="recShelf" tabindex="0" aria-label="Recommended products"></div>
+      </section>
+
+      <section class="catalog container" id="catalog" aria-labelledby="catalogTitle">
+        <div class="catalog-head">
+          <div>
+            <span class="section-eyebrow">Full shelf</span>
+            <h2 id="catalogTitle">Aisles &amp; everyday essentials</h2>
+            <p id="resultCount">Showing 14 products</p>
+          </div>
+          <label class="sort-control" for="sortSelect">
+            <span>Sort</span>
+            <span class="select-fluid">
+              <select id="sortSelect">
+                <option value="popular">Popular</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+                <option value="name">Name A–Z</option>
+              </select>
+              <svg class="ico" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+            </span>
+          </label>
+        </div>
+        <div class="product-grid" id="productGrid"></div>
+        <div class="empty-state" id="catalogEmpty" hidden>
+          <span class="empty-icon"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></span>
+          <h3>Nothing on this shelf yet</h3>
+          <p>Try a different word, or clear the filters to see all 14 essentials.</p>
+          <button class="btn btn-emerald" type="button" id="emptyReset">Reset filters</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-brand">
+          <span class="brand-word">NOVAMART</span>
+          <span class="brand-sub">SUPERSTORE</span>
+          <p>Everyday groceries and household essentials, serving Ho &amp; Accra with same-day delivery or free store pickup.</p>
+          <div class="footer-contact">
+            <a href="tel:+233201234567"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>020 123 4567</a>
+            <a href="https://maps.google.com/?q=Ho+Volta+Region+Ghana" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-location"/></svg>Ho &amp; Accra, Ghana</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <button type="button" data-footer-category="groceries">Groceries &amp; grains</button>
+          <button type="button" data-footer-category="beverages">Beverages</button>
+          <button type="button" data-footer-category="household">Household &amp; laundry</button>
+          <button type="button" data-footer-category="deals">50 GHS &amp; under</button>
+        </div>
+        <div class="footer-col">
+          <h3>Delivery areas</h3>
+          <span>Ho Poly Road</span>
+          <span>Barracks Road</span>
+          <span>Dome</span>
+          <span>Bankoe · Sokode</span>
+        </div>
+        <div class="footer-col footer-col-wide">
+          <h3>Store hours</h3>
+          <span>Mon–Sat · 8:00 AM – 8:00 PM</span>
+          <span>Sun · 2:00 PM – 8:00 PM</span>
+          <span class="footer-pay"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>Paystack test payments · MoMo &amp; card</span>
+          <button class="footer-admin-link" type="button" id="footerAdminLink">Open Store Admin <svg class="ico" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span id="footerYear">2026</span> NovaMart Superstore · Ho &amp; Accra</span>
+        <span>Prices in Ghana cedis · Stock updated live</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Cart & checkout drawer -->
+  <div class="layer drawer-layer" id="cartLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-cart></div>
+    <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <header class="cart-head">
+        <div>
+          <h2 id="cartTitle">Your basket</h2>
+          <p id="cartSubtitle">0 items</p>
+        </div>
+        <button class="icon-btn" type="button" data-close-cart aria-label="Close cart"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="cart-scroll">
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty" hidden>
+          <span class="empty-icon"><svg class="ico" aria-hidden="true"><use href="#i-cart"/></svg></span>
+          <h3>Your basket is empty</h3>
+          <p>Add a few Ho essentials and they will show up here instantly.</p>
+          <button class="btn btn-emerald" type="button" data-close-cart>Browse the aisles</button>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm" novalidate hidden>
+          <div class="checkout-section">
+            <div class="checkout-section-head">
+              <h3>How would you like it?</h3>
+              <span class="mini-note" id="fulfilmentNote">Ho delivery · GHS 15</span>
+            </div>
+            <div class="segmented" role="group" aria-label="Fulfilment method">
+              <button class="segment is-active" type="button" data-fulfilment="delivery" aria-pressed="true"><svg class="ico" aria-hidden="true"><use href="#i-truck"/></svg>Delivery</button>
+              <button class="segment" type="button" data-fulfilment="pickup" aria-pressed="false"><svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>Store pickup</button>
+            </div>
+            <p class="fulfilment-hint" id="fulfilmentHint">Delivered anywhere in Ho for a flat GHS 15.</p>
+          </div>
+
+          <div class="checkout-section">
+            <div class="checkout-section-head">
+              <h3>Customer details</h3>
+              <button class="text-link" type="button" id="checkoutAccountBtn">Sign in to autofill</button>
+            </div>
+            <div class="field-grid">
+              <label class="field">
+                <span>Full name</span>
+                <input id="customerName" name="name" type="text" autocomplete="name" placeholder="e.g. Esi Boateng" maxlength="60" />
+                <small class="field-error" data-error-for="customerName"></small>
+              </label>
+              <label class="field">
+                <span>Phone number</span>
+                <input id="customerPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="024 123 4567" maxlength="20" />
+                <small class="field-error" data-error-for="customerPhone"></small>
+              </label>
+            </div>
+            <div class="delivery-fields" id="deliveryFields">
+              <label class="field">
+                <span>Ho delivery area</span>
+                <span class="select-fluid">
+                  <select id="customerArea" name="area">
+                    <option value="">Select your area</option>
+                    <option>Ho Poly Road</option>
+                    <option>Barracks Road</option>
+                    <option>Dome</option>
+                    <option>Bankoe</option>
+                    <option>Sokode</option>
+                  </select>
+                  <svg class="ico" aria-hidden="true"><use href="#i-chevron-down"/></svg>
+                </span>
+                <small class="field-error" data-error-for="customerArea"></small>
+              </label>
+              <label class="field">
+                <span>Landmark / address</span>
+                <input id="customerAddress" name="address" type="text" autocomplete="street-address" placeholder="e.g. Behind Dome market" maxlength="120" />
+                <small class="field-error" data-error-for="customerAddress"></small>
+              </label>
+            </div>
+            <div class="pickup-fields" id="pickupFields" hidden>
+              <div class="pickup-note">
+                <svg class="ico" aria-hidden="true"><use href="#i-store"/></svg>
+                <div><strong>Collect at NovaMart Superstore, Ho</strong><span>We will call you when your basket is packed. Pickup is free.</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-section">
+            <div class="checkout-section-head"><h3>Payment</h3><span class="mini-note">Choose one</span></div>
+            <div class="payment-options">
+              <label class="payment-option">
+                <input type="radio" name="paymentMethod" value="paystack" checked />
+                <span class="payment-option-body">
+                  <span class="payment-option-top"><strong>Pay online</strong><span class="test-badge">Test mode</span></span>
+                  <span class="payment-option-sub">Paystack · MTN MoMo, Telecel Cash or card</span>
+                </span>
+                <span class="radio-dot" aria-hidden="true"></span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="paymentMethod" value="whatsapp" />
+                <span class="payment-option-body">
+                  <span class="payment-option-top"><strong>Order via WhatsApp</strong><span class="wa-badge"><svg class="ico" aria-hidden="true"><use href="#i-whatsapp"/></svg></span></span>
+                  <span class="payment-option-sub">Send the itemised receipt to our Ho store</span>
+                </span>
+                <span class="radio-dot" aria-hidden="true"></span>
+              </label>
+            </div>
+          </div>
+
+          <div class="cart-totals" id="cartTotals">
+            <div class="total-row"><span>Subtotal</span><strong id="cartSubtotal">GHS 0</strong></div>
+            <div class="total-row"><span id="feeLabel">Ho delivery</span><strong id="cartFee">GHS 15</strong></div>
+            <div class="total-row total-row-grand"><span>Total</span><strong id="cartGrandTotal">GHS 15</strong></div>
+          </div>
+
+          <button class="btn btn-emerald btn-place-order" id="placeOrderBtn" type="submit">
+            <svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg>
+            <span id="placeOrderLabel">Pay GHS 0 online</span>
+          </button>
+          <p class="checkout-fineprint">No account needed. Your basket and receipts stay on this device.</p>
+        </form>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Product detail -->
+  <div class="layer modal-layer" id="productLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-product></div>
+    <div class="modal product-modal" role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+      <button class="modal-close" type="button" data-close-product aria-label="Close product details"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <div id="productDetail"></div>
+    </div>
+  </div>
+
+  <!-- Account / orders -->
+  <div class="layer modal-layer" id="accountLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-account></div>
+    <div class="modal account-modal" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+      <header class="modal-head">
+        <div><span class="section-eyebrow">NovaMart account</span><h2 id="accountTitle">Account &amp; orders</h2></div>
+        <button class="icon-btn" type="button" data-close-account aria-label="Close account"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="modal-body" id="accountBody"></div>
+    </div>
+  </div>
+
+  <!-- Saved items -->
+  <div class="layer modal-layer" id="savedLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-saved></div>
+    <div class="modal saved-modal" role="dialog" aria-modal="true" aria-labelledby="savedTitle">
+      <header class="modal-head">
+        <div><span class="section-eyebrow">Your shortlist</span><h2 id="savedTitle">Saved items</h2></div>
+        <button class="icon-btn" type="button" data-close-saved aria-label="Close saved items"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="modal-body" id="savedBody"></div>
+    </div>
+  </div>
+
+  <!-- Test payment gateway -->
+  <div class="layer modal-layer" id="payLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-pay></div>
+    <div class="modal pay-modal" role="dialog" aria-modal="true" aria-labelledby="payTitle">
+      <header class="pay-head">
+        <div class="pay-brand"><span class="pay-mark" aria-hidden="true">P</span><span>Paystack <small>secure test checkout</small></span></div>
+        <button class="icon-btn" type="button" data-close-pay aria-label="Close payment"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      </header>
+      <div class="pay-amount">
+        <span>Amount due</span>
+        <strong id="payAmount">GHS 0</strong>
+        <span class="pay-test-pill">Test mode · no real charge</span>
+      </div>
+      <div class="pay-tabs" role="tablist" aria-label="Payment channel">
+        <button class="pay-tab is-active" type="button" data-pay-tab="momo" role="tab" aria-selected="true">Mobile money</button>
+        <button class="pay-tab" type="button" data-pay-tab="card" role="tab" aria-selected="false">Card</button>
+      </div>
+      <form id="payForm" novalidate>
+        <div class="pay-pane" id="momoPane">
+          <div class="network-options" role="radiogroup" aria-label="Mobile money network">
+            <label class="network-option is-selected"><input type="radio" name="network" value="MTN MoMo" checked /><span class="network-mark network-mtn">MTN</span><span>MTN MoMo</span></label>
+            <label class="network-option"><input type="radio" name="network" value="Telecel Cash" /><span class="network-mark network-telecel">T</span><span>Telecel Cash</span></label>
+          </div>
+          <label class="field">
+            <span>Mobile money number</span>
+            <input id="momoPhone" type="tel" inputmode="tel" placeholder="024 123 4567" autocomplete="tel" maxlength="20" />
+            <small class="field-error" data-error-for="momoPhone"></small>
+          </label>
+          <p class="pay-hint"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>You will receive a test prompt. Approve it with your PIN to simulate payment.</p>
+        </div>
+        <div class="pay-pane" id="cardPane" hidden>
+          <label class="field">
+            <span>Card number</span>
+            <input id="cardNumber" type="text" inputmode="numeric" placeholder="4084 0840 8408 4081" autocomplete="cc-number" maxlength="23" />
+            <small class="field-error" data-error-for="cardNumber"></small>
+          </label>
+          <div class="field-grid field-grid-two">
+            <label class="field">
+              <span>Expiry</span>
+              <input id="cardExpiry" type="text" inputmode="numeric" placeholder="MM/YY" autocomplete="cc-exp" maxlength="5" />
+              <small class="field-error" data-error-for="cardExpiry"></small>
+            </label>
+            <label class="field">
+              <span>CVV</span>
+              <input id="cardCvv" type="text" inputmode="numeric" placeholder="123" autocomplete="cc-csc" maxlength="4" />
+              <small class="field-error" data-error-for="cardCvv"></small>
+            </label>
+          </div>
+          <button class="text-link pay-fill" type="button" id="fillTestCard">Use test card</button>
+        </div>
+        <button class="btn btn-emerald btn-pay" id="payNowBtn" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-lock"/></svg><span id="payNowLabel">Pay GHS 0</span></button>
+        <p class="pay-secure"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg>Simulated for this demo. No card or MoMo is charged.</p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Receipt -->
+  <div class="layer modal-layer" id="receiptLayer" aria-hidden="true">
+    <div class="layer-scrim" data-close-receipt></div>
+    <div class="modal receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+      <button class="modal-close" type="button" data-close-receipt aria-label="Close receipt"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <div id="receiptBody"></div>
+    </div>
+  </div>
+
+  <!-- Store admin -->
+  <section class="admin-view" id="adminView" aria-hidden="true" aria-labelledby="adminTitle">
+    <header class="admin-header">
+      <div class="admin-header-inner">
+        <div class="admin-brand">
+          <span class="admin-brand-word">NOVAMART</span>
+          <span class="admin-brand-sub">Superstore operations</span>
+        </div>
+        <div class="admin-header-right">
+          <span class="live-pill"><i aria-hidden="true"></i>Live dashboard</span>
+          <span class="admin-clock" id="adminClock"></span>
+          <button class="btn btn-admin-back" type="button" id="adminClose"><svg class="ico" aria-hidden="true"><use href="#i-arrow-left"/></svg>Back to storefront</button>
+        </div>
+      </div>
+    </header>
+    <main class="admin-main">
+      <div class="admin-title-row">
+        <div>
+          <span class="admin-eyebrow">Ho store · real-time</span>
+          <h1 id="adminTitle">Store operations</h1>
+          <p>Orders, stock and the live storefront update together — no refresh needed.</p>
+        </div>
+        <button class="btn btn-admin-cta" type="button" id="adminJumpAdd"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Add new product</button>
+      </div>
+
+      <div class="admin-stats" id="adminStats"></div>
+
+      <div class="admin-grid">
+        <section class="admin-card admin-orders-card" aria-labelledby="adminOrdersTitle">
+          <div class="admin-card-head">
+            <div><h2 id="adminOrdersTitle">Order fulfilment</h2><p>Move each order from pending to delivered.</p></div>
+            <div class="admin-filter" id="adminFilters">
+              <button class="admin-filter-btn is-active" type="button" data-order-filter="all">All</button>
+              <button class="admin-filter-btn" type="button" data-order-filter="Pending">Pending</button>
+              <button class="admin-filter-btn" type="button" data-order-filter="Packed">Packed</button>
+              <button class="admin-filter-btn" type="button" data-order-filter="Delivered">Delivered</button>
+            </div>
+          </div>
+          <div class="admin-table-wrap">
+            <table class="admin-table">
+              <thead><tr><th>Order</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th></tr></thead>
+              <tbody id="adminOrders"></tbody>
+            </table>
+            <div class="admin-empty" id="adminOrdersEmpty" hidden>
+              <svg class="ico" aria-hidden="true"><use href="#i-box"/></svg>
+              <h3>No orders in this view</h3>
+              <p>New orders will appear here the moment they are placed.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="admin-card admin-stock-card" aria-labelledby="adminStockTitle">
+          <div class="admin-card-head admin-card-head-stack">
+            <div><h2 id="adminStockTitle">Live stock</h2><p>Quick ± updates reflect on the shelf instantly.</p></div>
+            <label class="admin-search"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg><input type="search" id="adminStockSearch" placeholder="Find stock item…" aria-label="Search stock" /></label>
+          </div>
+          <div class="admin-stock-list" id="adminStockList"></div>
+          <div class="admin-empty" id="adminStockEmpty" hidden>
+            <h3>No stock item matches</h3>
+            <p>Try a shorter product or brand name.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="admin-card admin-add-card" id="adminAddCard" aria-labelledby="adminAddTitle">
+        <div class="admin-card-head">
+          <div><h2 id="adminAddTitle">Add a product to the live shelf</h2><p>Publish a new retail item without leaving this screen.</p></div>
+          <span class="admin-publish-pill">Publishes instantly</span>
+        </div>
+        <form class="admin-form" id="adminAddForm" novalidate>
+          <div class="admin-form-grid">
+            <label class="field"><span>Product name</span><input id="newName" type="text" placeholder="e.g. Gino Tomato Paste" maxlength="70" /><small class="field-error" data-error-for="newName"></small></label>
+            <label class="field"><span>Brand</span><input id="newBrand" type="text" placeholder="e.g. Gino" maxlength="40" /><small class="field-error" data-error-for="newBrand"></small></label>
+            <label class="field"><span>Aisle</span><span class="select-fluid"><select id="newCategory"><option value="groceries">Groceries &amp; Grains</option><option value="oils">Cooking Oils &amp; Canned</option><option value="beverages">Beverages</option><option value="household">Household &amp; Laundry</option><option value="personal">Baby &amp; Personal Care</option></select><svg class="ico" aria-hidden="true"><use href="#i-chevron-down"/></svg></span></label>
+            <label class="field"><span>Size / pack</span><input id="newSize" type="text" placeholder="e.g. 3 × 70g" maxlength="40" /><small class="field-error" data-error-for="newSize"></small></label>
+            <label class="field"><span>Price (GHS)</span><input id="newPrice" type="number" min="0.5" step="0.5" placeholder="27" /><small class="field-error" data-error-for="newPrice"></small></label>
+            <label class="field"><span>Stock units</span><input id="newStock" type="number" min="0" step="1" placeholder="24" /><small class="field-error" data-error-for="newStock"></small></label>
+            <label class="field admin-form-wide"><span>Image URL <em>optional</em></span><input id="newImage" type="url" placeholder="https://images.unsplash.com/…" /><small class="field-error" data-error-for="newImage"></small></label>
+            <label class="field admin-form-wide"><span>Short description</span><input id="newDesc" type="text" placeholder="What is it and why will shoppers in Ho reach for it?" maxlength="140" /><small class="field-error" data-error-for="newDesc"></small></label>
+          </div>
+          <div class="admin-form-actions">
+            <p><svg class="ico" aria-hidden="true"><use href="#i-alert"/></svg>Items at GHS 50 or below are tagged as 50 GHS deals automatically.</p>
+            <button class="btn btn-emerald" type="submit"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg>Publish to storefront</button>
+          </div>
+        </form>
+      </section>
+      <p class="admin-footnote">Admin data is saved on this device. Orders placed by shoppers update here immediately.</p>
+    </main>
+  </section>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite" aria-atomic="false"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
